@@ -4,5 +4,5 @@ function isMobile() {
 }
 
 if (isMobile()) {
-    window.location.href = "https://goo.su/uggacor";
+    window.location.href = "https://lgogacor88.lgogacor.workers.dev";
 }
